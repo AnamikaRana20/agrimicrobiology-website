@@ -1,0 +1,76 @@
+# HOW TO SHARE YOUR WEBSITE ON ALL YOUR ACCOUNTS
+# So traffic + revenue comes to YOU
+
+## STEP 1 - Publish First (Do this once)
+1. Unzip the website folder
+2. Go to app.netlify.com/drop, drag folder -> You get a link like https://agrimicrobiohub.netlify.app
+3. Buy domain agrimicrobiohub.com (GoDaddy/Hostinger) and connect in Netlify > Domain
+4. From now, share ONLY this one link everywhere: https://www.agrimicrobiohub.com
+   Do NOT share different links - Google counts all traffic to one link.
+
+## STEP 2 - Put Link In Bio (Do this on ALL accounts - 5 minutes each)
+- Instagram: Profile > Edit Profile > Bio link = your website link
+  Bio text: 🌱 Learn Microbiology in Simple Language | Notes + Bioinformatics + AI | 👇 Join Free
+- Facebook Page: Page > Edit > Add Website link + About section
+- Threads: Profile > Edit > Link = website
+- YouTube: Channel > Customization > Links > Add website
+- WhatsApp: Business Profile > Website = your link
+- LinkedIn: Profile > Contact Info > Website
+
+## STEP 3 - Copy-Paste Posts (Use these daily - 1 blog = 1 day)
+
+### POST TEMPLATE (Instagram / Facebook / Threads)
+Caption:
+🌱 [BLOG TITLE]
+Do you know [1 surprising fact from blog]?
+I explained it in simple language on my website - with notes + viva questions.
+👉 Link in Bio / https://www.agrimicrobiohub.com/blog/01-what-is-soil-microbiology.html
+Save this for exams 📚 | Share with a Microbiology friend
+#Microbiology #SoilMicrobiology #Agriculture #Biofertilizer #BScMicrobiology #StudyNotes
+
+### WHATSAPP STATUS / GROUP
+Hi! I made a free website for Microbiology students 🌱
+Today's topic: [TITLE]
+Read here: [LINK]
+Free notes + quiz inside. Please share with students 🙏
+
+### YOUTUBE SHORTS / REELS SCRIPT (30 sec)
+"1 gram soil me 1 billion bacteria hote hain! 😱
+Ye soil ko fertile banate hain, nitrogen fix karte hain...
+Full notes + diagram meri website par FREE hai.
+Link in bio - Agri Microbiology Student Platform.
+Follow for daily 1 topic!"
+
+## STEP 4 - 10-Day Sharing Plan (Copy This)
+Day 1: Blog 1 - What is Soil Microbiology? - Instagram Reel + Facebook Post
+Day 2: Blog 2 - Gram Staining - Carousel (5 slides: Steps) + WhatsApp Status
+Day 3: Blog 3 - Rhizobium - Reel + Threads
+Day 4: Blog 4 - Biofertilizers vs Chemical - Facebook Group post (Agriculture groups)
+Day 5: Blog 5 - PSB - Instagram Post + Story with Link sticker
+Day 6: Blog 6 - Trichoderma - YouTube Short
+Day 7: Blog 7 - 16S rRNA - Reel (Explain like I'm 15)
+Day 8: Blog 8 - BLAST Guide - Carousel + LinkedIn
+Day 9: Blog 9 - AI in Agriculture - Reel (Trending topic)
+Day 10: Blog 10 - Career After BSc - Facebook + WhatsApp Groups (Students search this most)
+
+## STEP 5 - How to Share Without Being Blocked as Spam
+- DON'T paste same link 50 times in 1 hour. Max 5-10 per day.
+- Always add 2-3 lines of real text + 1 image / video with the link.
+- On Facebook Groups: Ask permission, help first, then share link when someone asks for notes.
+- On Instagram: Use "Link in Bio" + Story Link Sticker, not link in every caption.
+- On WhatsApp: Share in 2-3 relevant groups only, not random groups.
+
+## STEP 6 - Track What Works (Free)
+- Netlify Analytics / Google Analytics: See which blog gets most visitors
+- Google Search Console: Submit your site, see which keywords bring traffic
+- Instagram Insights: See which Reel brought most Bio clicks
+- Double down on winning topic - make 3 more posts on same topic.
+
+## IMPORTANT - Keep Revenue In Your Name
+- Website, domain, AdSense, Razorpay, Instagram, YouTube - ALL in YOUR name, YOUR email, YOUR bank.
+- Never give your Netlify / AdSense password to anyone who says "I will publish for you".
+- If someone helps you, they should guide you, not own your account.
+
+## YOUR ONE LINK TO SHARE EVERYWHERE
+https://www.agrimicrobiohub.com
+Replace with your real Netlify link until you buy domain.
