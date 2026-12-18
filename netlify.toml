@@ -1,14 +1,3 @@
 [build]
   publish = "."
-  command = "echo 'Static site - no build needed'"
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Frame-Options = "DENY"
-    X-XSS-Protection = "1; mode=block"
-
-[[redirects]]
-  from = "/blog"
-  to = "/blog/index.html"
-  status = 200
+  command = "echo Static site"
