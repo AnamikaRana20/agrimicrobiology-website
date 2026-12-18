@@ -1,47 +1,14 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Agri Microbiology Student Platform | Learn • Research • Innovate • Grow</title>
-<meta name="description" content="Learn Soil Microbiology, Biofertilizers, Plant Health, Bioinformatics and AI in Science. Notes, lab protocols, quizzes, certification and career guidance for agriculture & microbiology students.">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="topbar"><div class="wrap"><a class="logo" href="#">🌱 AGRI <span>MICROBIOLOGY</span></a><nav><a href="#explore">Explore</a><a href="#bioinfo">Bioinformatics</a><a href="#ai">AI in Science</a><a href="#courses">Courses</a><a href="#join">Join</a></nav><a class="btn" href="#join">Register Now</a></div></header>
-<section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow">STUDENT PLATFORM • Learn • Research • Innovate • Grow</p><h1>THE FUTURE OF AGRICULTURE STARTS WITH <span>MICROBIOLOGY!</span></h1><p class="sub">Be a part of a community that learns, innovates and transforms agriculture. Notes, lab protocols, bioinformatics, AI tools, internships and career guidance — in simple language.</p><div class="cta"><a class="btn big" href="#join">JOIN US TODAY →</a><a class="btn ghost" href="#explore">Explore Topics</a></div><div class="badges"><span>✅ Online Access</span><span>✅ Interactive Learning</span><span>✅ Strong Community</span></div></div><div class="hero-card"><h3>Start Free Today</h3><p>Get 3 free notes + 1 quiz. No payment needed to start.</p><ul><li>✔ Soil Microbiology Notes</li><li>✔ Gram Staining Protocol</li><li>✔ Bioinformatics Roadmap</li></ul><a class="btn full" href="#join">Get Free Starter Pack</a><small>www.agrimicrobiohub.com • info@agrimicrobiohub.com</small></div></div></section>
-<section class="section"><div class="wrap"><h2>📚 Free Notes</h2><p>Exam-ready, simple language. Start with History of Microbiology.</p><div class="card"><h3>History of Microbiology - Free Notes</h3><p>Leeuwenhoek to Modern Microbiology • Germ Theory • Koch's Postulates • Golden Era • 10 Exam Questions • Timeline Table</p><a class="btn" href="notes/history-of-microbiology.html">Read Free Notes →</a></div></div></section><section id="explore" class="section"><div class="wrap"><h2>Explore. Learn. Innovate. Grow.</h2><p class="muted">Pick a track. Each track has notes + protocol + quiz.</p><div class="grid5">
-<div class="card"><h3>Soil Microbiology</h3><p>Understand the invisible life that nourishes our soil.</p><a href="#courses">View lessons →</a></div>
-<div class="card"><h3>Biofertilizers & Biopesticides</h3><p>Eco-friendly solutions for healthy soil and high productivity.</p><a href="#courses">View lessons →</a></div>
-<div class="card"><h3>Plant Health & Disease</h3><p>Learn to protect crops using microbial approaches.</p><a href="#courses">View lessons →</a></div>
-<div class="card"><h3>Sustainable Agriculture</h3><p>Build a green future through sustainable farming practices.</p><a href="#courses">View lessons →</a></div>
-<div class="card"><h3>Research & Innovation</h3><p>Work on new ideas and research for a better tomorrow. Now with Bioinformatics + AI.</p><a href="#bioinfo">View lessons →</a></div>
-</div></div></section>
-<section id="bioinfo" class="section alt"><div class="wrap"><h2>🧬 Bioinformatics for Microbiology</h2><p class="muted">From DNA sequences to discoveries — tools modern microbiologists use every day.</p><div class="grid3">
-<div class="card"><h3>Genomics & Sequence Analysis</h3><p>DNA/RNA, genome assembly, gene finding.</p><b>Tools:</b> NCBI, BLAST, FASTA</div>
-<div class="card"><h3>Metagenomics & Microbiome</h3><p>Study soil microbes without culturing them.</p><b>Tools:</b> QIIME 2, MG-RAST, 16S rRNA</div>
-<div class="card"><h3>Phylogenetics</h3><p>Build trees to see how microbes are related.</p><b>Tools:</b> MEGA, PhyML, iTOL</div>
-<div class="card"><h3>Protein Structure</h3><p>Predict what microbial proteins do.</p><b>Tools:</b> AlphaFold, PDB, UniProt, PyMOL</div>
-<div class="card"><h3>Databases & Data Mining</h3><p>Find and use biological data correctly.</p><b>Tools:</b> GenBank, ENA, KEGG, PubMed</div>
-<div class="card highlight"><h3>8-Week Roadmap</h3><p>Week 1-2: NCBI/BLAST<br>Week 3-4: Alignment + Phylogeny<br>Week 5-6: Metagenomics<br>Week 7-8: Soil Microbe Mini-Project</p></div>
-</div>
-<div class="tool"><h3>Try It: DNA Base Counter</h3><p>Paste DNA, e.g. ATGCGTACGTAG</p><textarea id="dna" placeholder="ATGCGTACGTAG...">ATGCGTACGTAG</textarea><button onclick="countDNA()">Count Bases</button><p id="dnaResult"></p></div>
-</div></section>
-<section id="ai" class="section"><div class="wrap"><h2>🤖 AI in Science & Microbiology</h2><p class="muted">How AI is changing agriculture, microbiology and research.</p><div class="grid3">
-<div class="card"><h3>AI for Microbe Discovery</h3><p>AI predicts new antibiotics, enzymes and biofertilizers from genomic data.</p></div>
-<div class="card"><h3>AI in Plant Disease Detection</h3><p>Phone photos + AI detect leaf disease early.</p></div>
-<div class="card"><h3>AI for Soil Health</h3><p>AI predicts fertility, nutrient deficiency and best crops from soil + weather data.</p></div>
-<div class="card"><h3>AI in Lab Research</h3><p>AI helps design experiments, analyse plates, count colonies, read results faster.</p></div>
-<div class="card"><h3>AI for Drug & Vaccine Research</h3><p>AI screens molecules, predicts protein-drug interaction, speeds discovery.</p></div>
-<div class="card highlight"><h3>AI Tools Students Must Know</h3><p>Meta AI / ChatGPT for ideas, AlphaFold for proteins, Elicit / Consensus for papers, BioRender for figures, Python + Google Colab for analysis.</p></div>
-</div><div class="tool"><h3>AI Prompt Lab</h3><label>Choose a task:</label><select id="promptTask" onchange="showPrompt()"><option value="explain">Explain a topic simply</option><option value="mcq">Make MCQs</option><option value="paper">Summarise a paper</option><option value="exp">Design an experiment</option><option value="protocol">Write a lab protocol</option></select><p id="promptOut" class="prompt"></p><button onclick="copyPrompt()">Copy Prompt</button><p><b>AI Ethics:</b> Always verify with textbooks/papers • Never fake data • Cite AI help honestly • Don't upload unpublished research.</p></div></div></section>
-<section id="courses" class="section alt"><div class="wrap"><h2>📚 Courses & Study Materials</h2><p class="muted">Free to start. Paid courses unlock certificates, full notes + live doubt support.</p><div class="grid3">
-<div class="card price"><span class="tag">FREE</span><h3>Starter Pack</h3><p class="big">₹0</p><ul><li>3 Notes PDFs</li><li>1 Lab Protocol</li><li>2 Quizzes</li><li>Community Access</li></ul><a class="btn full" href="#join">Start Free</a></div>
-<div class="card price featured"><span class="tag">BESTSELLER</span><h3>Soil Microbiology Mastery</h3><p class="big">₹499</p><ul><li>25 Notes + 10 Protocols</li><li>Biofertilizer Practicals</li><li>Certificate</li><li>20 MCQs Sets</li></ul><a class="btn full" href="#join">Enroll Now</a><small>Pay via Razorpay / UPI — you keep 100% after gateway fee</small></div>
-<div class="card price"><span class="tag">ADVANCED</span><h3>Bioinformatics + AI Bundle</h3><p class="big">₹999</p><ul><li>BLAST, Phylogeny, Metagenomics</li><li>AI Prompt Lab + Python Basics</li><li>Mini Project + Certificate</li><li>Career Guidance Call</li></ul><a class="btn full" href="#join">Enroll Now</a></div>
-</div><p class="muted center">Want to sell e-books too? Add a Gumroad / Razorpay link here. Example: <b>eBook: 100 Microbiology MCQs — ₹99</b></p></div></section>
-<section id="join" class="section"><div class="wrap join-grid"><div><h2>Who Can Join?</h2><ul class="check"><li>Agriculture Students</li><li>Microbiology Students</li><li>Biotechnology Students</li><li>Researchers</li><li>Young Agripreneurs</li></ul><h3>Why Join Us?</h3><ul class="check"><li>Learn from industry experts</li><li>Stay updated with latest innovations</li><li>Enhance practical & research skills</li><li>Connect with a community</li><li>Better opportunities for your future</li></ul></div><form class="form" onsubmit="submitForm(event)"><h3>REGISTER NOW</h3><p>Fill this — we will contact you on email/WhatsApp.</p><input required placeholder="Full Name" id="name"><input required type="email" placeholder="Email" id="email"><input placeholder="Phone / WhatsApp" id="phone"><select id="type"><option>Student</option><option>Researcher</option><option>Agripreneur</option><option>Teacher</option></select><select id="interest"><option>Soil Microbiology</option><option>Biofertilizers</option><option>Plant Health</option><option>Bioinformatics</option><option>AI in Science</option></select><textarea placeholder="Your goal / message"></textarea><button class="btn full" type="submit">Submit Registration →</button><p id="formMsg"></p><small>On publish, connect this form to Google Forms / Formspree / Netlify Forms to get leads in your email.</small></form></div></section>
-<footer><div class="wrap foot"><div><b>AGRI MICROBIOLOGY</b><p>Learn Today, Lead Tomorrow!</p></div><div>🌐 www.agrimicrobiohub.com<br>✉️ info@agrimicrobiohub.com</div><div>ONLINE ACCESS • INTERACTIVE LEARNING • STRONG COMMUNITY</div></div><p class="center small">© 2026 Agri Microbiology Student Platform. All rights reserved. • Privacy Policy • Terms • Refund Policy (required for payments)</p></footer>
-<script src="script.js"></script>
-</body>
-</html>
+<!DOCTYPE html><html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Blog | Agri Microbiology</title><link rel="stylesheet" href="../styles.css"></head><body>
+<header class="topbar"><div class="wrap"><a class="logo" href="../index.html">🌱 AGRI <span>MICROBIOLOGY</span></a></div></header>
+<div class="wrap" style="padding:30px 20px"><h1>📝 Blog - Learn Microbiology in Simple Language</h1><p>10 SEO-ready articles. Share 1 per day on Instagram / Facebook / WhatsApp.</p><ul style="font-size:18px;line-height:2">
+<li><a href="01-what-is-soil-microbiology.html">1. What is Soil Microbiology?</a></li>
+<li><a href="02-gram-staining-step-by-step.html">2. Gram Staining Step-by-Step</a></li>
+<li><a href="03-rhizobium-biofertilizer.html">3. Rhizobium Biofertilizer</a></li>
+<li><a href="04-biofertilizers-vs-chemical-fertilizers.html">4. Biofertilizers vs Chemical Fertilizers</a></li>
+<li><a href="05-psb-phosphorus-solubilizing-bacteria.html">5. PSB - Phosphorus Solubilizing Bacteria</a></li>
+<li><a href="06-trichoderma-biopesticide.html">6. Trichoderma Biopesticide</a></li>
+<li><a href="07-16s-rrna-metagenomics.html">7. What is 16S rRNA & Metagenomics?</a></li>
+<li><a href="08-blast-ncbi-beginner-guide.html">8. How to Use BLAST on NCBI</a></li>
+<li><a href="09-ai-in-agriculture.html">9. AI in Agriculture</a></li>
+<li><a href="10-career-after-bsc-microbiology.html">10. Career After BSc Microbiology</a></li>
+</ul><a class="btn" href="../index.html">Back to Home</a></div></body></html>
